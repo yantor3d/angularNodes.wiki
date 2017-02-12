@@ -1,4 +1,4 @@
-# arrayAngleIterator
+# arrayAngleIter
 Unpacks an array of doubles as doubleAngles.
 
 Attribute Name | Description | Attribute Type 
